@@ -1,0 +1,87 @@
+header{
+    text-decoration: none;
+    background:black;
+    color: #fff;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 70px;
+}
+header > h1{
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: 600;
+}
+.nav-links{
+    text-decoration: none;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-links > li > a{
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links > li > a :hover{
+    opacity: .7;
+}
+main{
+    background: #454545;
+    min-height: calc(100vh - 70px);
+}
+.peliculas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+.peliculas > h2{
+    font-size: 30px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 40px;
+}
+.peliculas-container{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    flex-wrap: wrap;
+}
+
+.movie-container{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.movie-container >img{
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+.movie-container >img:hover{
+    transform: scale(1.03);
+    border-radius: 60px;
+}
+.movie-container >h3{
+    color: #fff;
+    text-align: center;
+}
+.movie-container >button{
+    background: blue;
+    color: #fff;
+    font-weight: 600;
+    border: 0;
+    border-radius: 15px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.movie-container >button:hover{
+    opacity: 0.7;
+    transform: scale(1.3);
+}

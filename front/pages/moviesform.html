@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/index.css">
+    <link rel="stylesheet" href="../styles/moviesform.css">
+    <title>Formulario de Peliculas</title>
+  </head>
+  <body>
+    <header>
+      <h1>Henry movies</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../pages/historia.html">Historia del Cine</a></li>
+          <li><a href="./sobremi.html">Sobre Mi</a></li>
+          <li><a href="#">Formulario de Peliculas</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="movie-form-section">
+        <h2>Formulario de Peliculas</h2>
+        <form class="movie-form" id="movieForm">
+          <div class="imput-group">
+            <label>Titulo</label>
+            <input type="text" name="title" required>
+          </div>
+          <div class="imput-group">
+            <label>Año</label>
+            <input type="number" name="year" required>
+          </div>
+          <div class="imput-group">
+            <label>Director</label>
+            <input type="text" name="director" required>
+          </div>
+          <div class="imput-group">
+            <label>Duracion:(minutos)</label>
+            <input type="text" name="duration" required>
+          </div>
+          <div class="imput-group">
+            <label>Generos</label>
+            <div class="genre-checkboxes" id="genreCheckboxes"></div>
+          </div>
+          <div class="imput-group">
+            <label>Puntaje(1-5)</label>
+            <input type="number" name="rate" required>
+          </div>
+          <div class="imput-group">
+            <label>Poster</label>
+            <input type="url" name="poster" required>
+          </div>
+          <div class="movie-form-buttons">
+            <button class="movie-form-clear-button" id="movieFormClearButton" type="button">Limpiar Formulario</button>
+            <button class="movie-form-submit-button" id="movieFormSubmitButton">Enviar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script src="../public/movieform.bundle.js"></script>
+</body>
+</html>

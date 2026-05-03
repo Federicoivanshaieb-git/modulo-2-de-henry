@@ -1,0 +1,34 @@
+:root {
+    --primary-color: #4f46e5;      /* Azul vibrante */
+    --bg-color: #f1f5f9;           /* Gris muy claro */
+    --text-dark: black;          /* Azul oscuro casi negro */
+    --card-bg: #ffffff;
+    --input-focus-bg: #eff6ff;     /* Azul muy tenue para focus */
+}
+#aboutMe article {
+    background: var(--text-dark);
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px var(--card-bg);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 25px;
+    color: var(--card-bg);
+}
+
+#aboutMe img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+
+}
+
+#aboutMe h2 {
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}

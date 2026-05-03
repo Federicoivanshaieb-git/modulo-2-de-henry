@@ -1,0 +1,87 @@
+:root {
+    /* Paleta Cine Moderno */
+    --color-fondo: #0f1115;      /* Negro azulado profundo */
+    --color-tarjeta: #1a1d23;    /* Gris azulado oscuro */
+    --color-primario: #0066ff;   /* Tu azul de Henry, más vibrante */
+    --color-texto-principal: #f5f5f7;
+    --color-texto-secundario: #a1a1a6;
+    --color-borde: rgba(255, 255, 255, 0.1);
+}
+
+/* Contenedor Principal (70% como tu home) */
+.contenedor-historia {
+    width: 100%;
+    padding: 20px;
+    color: var(--color-texto-principal);
+}
+
+.titulo-marquesina {
+    font-size: 3rem;
+    color: var(--color-primario);
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.texto-destacado {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    text-align: center;
+    color: var(--color-texto-secundario);
+    margin-bottom: 60px;
+}
+
+/* Tarjetas de Etapas */
+.etapa-historica {
+    background: var(--color-tarjeta);
+    padding: 40px;
+    border-radius: 20px; /* Igual que tus fotos */
+    margin-bottom: 40px;
+    border: 1px solid var(--color-borde);
+    transition: 0.4s ease;
+}
+
+.etapa-historica:hover {
+    border-color: var(--color-primario);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 102, 255, 0.1);
+}
+
+.etapa-indice {
+    color: var(--color-primario);
+    font-weight: 800;
+    margin-right: 10px;
+}
+
+.etapa-periodo {
+    font-size: 1rem;
+    color: var(--color-texto-secundario);
+    font-weight: 400;
+}
+
+.lista-detalles {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.lista-detalles li {
+    padding: 10px 0;
+    border-top: 1px solid var(--color-borde);
+}
+
+.lista-detalles li strong {
+    color: var(--color-primario);
+}
+
+/* Cita Estilizada */
+.cita-cinematografica {
+    font-style: italic;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 30px;
+    margin: 40px 0;
+    background: rgba(0, 102, 255, 0.05);
+    border-radius: 15px;
+}
